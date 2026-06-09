@@ -70,5 +70,8 @@
       "axios@<1.15.0": "1.15.1",
       "follow-redirects@<1.16.0": "1.16.0"
     }
+  },
+  "dependencies": {
+    "deepagents": "^1.10.2"
   }
 }
